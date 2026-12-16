@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  ::selection {
+    @apply bg-gray-800 text-white;
+  }
+}
+
+@theme {
+  --font-vt323: "VT323", monospace;
+  --color-dmc: #5623a7e5;
+}
